@@ -176,15 +176,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;line-height:1.7;paddi
 .lb-cap{text-align:center;color:#fff;font-weight:700;font-size:15px;padding:14px 18px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .lb-cap small{display:block;color:rgba(255,255,255,.7);font-weight:500;font-size:13px;margin-top:3px}
 /* FAIXAS MCMV — legenda e etiquetas */
-.faixas{margin:14px 22px 0;border:1.5px solid var(--line);border-radius:18px;padding:16px;background:var(--surface-2)}
-.faixas h3{margin:0 0 4px;font-size:17px}
-.faixas>p{margin:0 0 12px;color:var(--muted);font-size:13.5px;line-height:1.55}
-.faixas .grid{display:grid;gap:10px}
-@media(min-width:560px){.faixas .grid{grid-template-columns:repeat(3,1fr)}}
-.faixas .fbox{border-radius:14px;padding:12px 13px;line-height:1.45}
-.faixas .fbox b{display:block;font-size:15px}
-.faixas .fbox span{display:block;font-size:13px;margin-top:3px}
-.f12{background:#dff2e4;color:#075c2c}.f3{background:#e1edf8;color:#174a73}
+@media(min-width:560px){.f12{background:#dff2e4;color:#075c2c}.f3{background:#e1edf8;color:#174a73}
 .f4{background:#f0e7f7;color:#55306e}.facima{background:#eceff0;color:#46525a}
 @media(prefers-color-scheme:dark){
   .f12{background:#1d3a28;color:#8fe3ae}.f3{background:#1c3044;color:#a9cff2}
@@ -293,16 +285,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-o
     <div class="subhead">
       <button class="back" type="button" data-goto="home" aria-label="Voltar">←</button>
       <div><h2>Empreendimentos disponíveis</h2></div>
-    </div>
-    <div class="faixas" aria-label="Faixas de renda do Minha Casa, Minha Vida">
-      <h3>Qual é a sua faixa do Minha Casa, Minha Vida?</h3>
-      <p>Cada empreendimento traz a etiqueta da faixa correspondente ao valor das unidades dele. Quando o preço cruza o teto de uma faixa, aparecem duas etiquetas — depende da unidade escolhida.</p>
-      <div class="grid">
-        <div class="fbox f12"><b>Faixa 1 e 2</b><span>Renda bruta de R$ 2.550 a R$ 5.000</span><span>Imóvel de até R$ 270.000</span></div>
-        <div class="fbox f3"><b>Faixa 3</b><span>Renda bruta de R$ 5.000,01 a R$ 9.600</span><span>Imóvel de até R$ 400.000</span></div>
-        <div class="fbox f4"><b>Faixa 4</b><span>Renda bruta de R$ 9.600,01 a R$ 13.000</span><span>Imóvel de até R$ 600.000</span></div>
-      </div>
-      <p style="margin:12px 0 0">O enquadramento final depende do valor da unidade e da análise de renda e crédito. A etiqueta é uma referência para você se localizar — não é promessa de aprovação ou de subsídio.</p>
     </div>
     <div class="filters">
       <input id="f-busca" type="search" placeholder="Buscar empreendimento ou região…" aria-label="Buscar empreendimento ou região">
