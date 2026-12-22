@@ -30,7 +30,7 @@
   --green:#2fbf71;--green-dark:#25a35e;--green-soft:#1d3325;--line:#2a3d30;--shadow:0 18px 45px rgba(0,0,0,.45)}
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;font-family:Archivo,system-ui,sans-serif;background:var(--bg);color:var(--ink);
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 button,a,input,select,textarea{font:inherit}
@@ -187,16 +187,18 @@ footer{text-align:center;color:var(--muted);font-size:13px;line-height:1.7;paddi
 .mcmv .ftag{font-weight:800;font-size:12.5px;letter-spacing:.02em;padding:7px 11px;border-radius:999px}
 .mcmv small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;margin-top:7px}
 /* FORMULÁRIO */
-form{padding:16px 22px 28px;display:grid;grid-template-columns:1fr;gap:18px}
+form{padding:16px 22px 28px;display:flex;flex-direction:column;gap:18px}
 form>*{min-width:0}
-label{display:block;font-weight:700;font-size:14px;line-height:1.45}
+.field{display:block;width:100%}
+.field>label{display:block;font-weight:700;font-size:15px;line-height:1.45;margin:0 0 8px}
+label{display:block;font-weight:700;font-size:15px;line-height:1.45}
 label small{font-weight:400;color:var(--muted)}
-input,select,textarea{display:block;width:100%;max-width:100%;margin-top:8px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface-2);
+input,select,textarea{display:block;width:100%;max-width:100%;margin:0;border:1.5px solid var(--line);border-radius:14px;background:var(--surface-2);
   color:var(--ink);padding:13px 14px;font-size:16px}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:1px}
 .row2{display:grid;gap:16px}
 @media(min-width:540px){.row2{grid-template-columns:1fr 1fr}}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:0}
 .chips button{flex:1 1 0}
 .chips button{border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:999px;
   padding:10px 16px;font-weight:700;cursor:pointer}
@@ -344,40 +346,36 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-o
       <div><h2>Encontrar meu apartamento</h2><p>Preencha rapidinho: suas respostas chegam prontas no WhatsApp do Gabriel.</p></div>
     </div>
     <form id="lead-form" novalidate>
-      <label>Seu nome
-        <input name="nome" type="text" autocomplete="name" placeholder="Como posso te chamar?" required>
-      </label>
-      <div class="row2">
-        <label>Seu WhatsApp
-          <input name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(71) 90000-0000" required>
-        </label>
-        <label>Cidade de interesse
-          <select name="cidade">
-            <option>Salvador</option>
-            <option>Abrantes</option>
-          </select>
-        </label>
+      <div class="field">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Como posso te chamar?" required>
       </div>
-      <label>Renda bruta mensal da família <small>(soma de quem vai compor renda — é ela que define sua faixa do Minha Casa, Minha Vida)</small>
+      <div class="field">
+        <label for="f-telefone">Seu WhatsApp</label>
+        <input id="f-telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(71) 90000-0000" required>
+      </div>
+      <div class="field">
+        <label for="f-cidade-form">Cidade de interesse</label>
+        <select id="f-cidade-form" name="cidade">
+          <option>Salvador</option>
+          <option>Abrantes</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="renda-bruta">Renda bruta mensal da família <small>(soma de quem vai compor renda — é ela que define sua faixa do Minha Casa, Minha Vida)</small></label>
         <input name="renda" id="renda-bruta" type="text" inputmode="numeric" autocomplete="off" placeholder="Ex.: R$ 4.500">
-      </label>
+      </div>
       <div class="sugestao" id="sugestao" aria-live="polite">
         <p><strong style="color:var(--ink)">Sua faixa do Minha Casa, Minha Vida aparece aqui.</strong><br>
         Informe sua renda bruta mensal acima e a gente indica a faixa e os empreendimentos com unidades até o teto dela — Faixa 1 e 2 (renda de R$ 2.550 a R$ 5.000, imóvel até R$ 270.000), Faixa 3 (R$ 5.000,01 a R$ 9.600, até R$ 400.000) ou Faixa 4 (R$ 9.600,01 a R$ 13.000, até R$ 600.000). Toque nos empreendimentos que você gostar para marcá-los na mensagem.</p>
       </div>
-      <label>Qual o valor ideal de parcela por mês? <small>(opcional)</small>
-        <input name="parcela" id="parcela-ideal" type="text" inputmode="numeric" autocomplete="off" placeholder="Ex.: R$ 1.500">
-      </label>
-      <label>Você tem FGTS para usar na entrada?
-        <span class="chips" id="fgts">
+      <div class="field"><label for="parcela-ideal">Qual o valor ideal de parcela por mês? <small>(opcional)</small></label><input name="parcela" id="parcela-ideal" type="text" inputmode="numeric" autocomplete="off" placeholder="Ex.: R$ 1.500"></div>
+      <div class="field"><label>Você tem FGTS para usar na entrada?</label><span class="chips" id="fgts">
           <button type="button" aria-pressed="true">Sim</button>
           <button type="button" aria-pressed="false">Não</button>
           <button type="button" aria-pressed="false">Não sei</button>
-        </span>
-      </label>
-      <label>Quer contar algo mais? <small>(opcional)</small>
-        <textarea name="mensagem" rows="3" placeholder="Ex.: quero perto do trabalho, tenho um valor de entrada, preciso me mudar até…"></textarea>
-      </label>
+        </span></div>
+      <div class="field"><label for="f-mensagem">Quer contar algo mais? <small>(opcional)</small></label><textarea id="f-mensagem" name="mensagem" rows="3" placeholder="Ex.: quero perto do trabalho, tenho um valor de entrada, preciso me mudar até…"></textarea></div>
       <p class="err" id="form-err" role="alert"></p>
       <button class="cta" type="submit" data-track="enviar_formulario">Enviar para o WhatsApp do Gabriel</button>
       <p class="note" style="padding:0">Ao enviar, o WhatsApp abre com sua mensagem pronta — é só apertar enviar por lá. Seus dados não ficam salvos nesta página.</p>
