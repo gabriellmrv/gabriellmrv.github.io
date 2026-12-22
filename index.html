@@ -176,7 +176,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;line-height:1.7;paddi
 .lb-cap{text-align:center;color:#fff;font-weight:700;font-size:15px;padding:14px 18px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .lb-cap small{display:block;color:rgba(255,255,255,.7);font-weight:500;font-size:13px;margin-top:3px}
 /* FAIXAS MCMV — legenda e etiquetas */
-@media(min-width:560px){.f12{background:#dff2e4;color:#075c2c}.f3{background:#e1edf8;color:#174a73}
+.f12{background:#dff2e4;color:#075c2c}.f3{background:#e1edf8;color:#174a73}
 .f4{background:#f0e7f7;color:#55306e}.facima{background:#eceff0;color:#46525a}
 @media(prefers-color-scheme:dark){
   .f12{background:#1d3a28;color:#8fe3ae}.f3{background:#1c3044;color:#a9cff2}
@@ -203,6 +203,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-o
 .chips button{border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:999px;
   padding:16px;font-weight:700;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+select[name="cidade"]{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%235b6b60' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center}
 .err{color:#c62828;font-size:13.5px;font-weight:600;display:none}
 @media(prefers-color-scheme:dark){.err{color:#ff8a80}}
 /* Sugestão pela renda bruta */
