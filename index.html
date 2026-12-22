@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Gabriel Almeida — Consultor Imobiliário MRV em Salvador | CRECI 34409</title>
+<meta name="description" content="Gabriel Almeida, consultor imobiliário da MRV Engenharia em Salvador e Região Metropolitana. Fale no WhatsApp, veja empreendimentos disponíveis e encontre seu apartamento. CRECI 34409.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gabriel Almeida — Consultor Imobiliário MRV">
+<meta property="og:description" content="Apartamentos MRV em Salvador e Região Metropolitana. Atendimento pelo WhatsApp: (71) 98319-1355.">
+<meta property="og:image" content="https://gabrielaj100302-code.github.io/assets/img-001.svg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Gabriel Almeida","jobTitle":"Consultor Imobiliário","worksFor":{"@type":"Organization","name":"MRV Engenharia"},"areaServed":"Salvador e Região Metropolitana - BA","telephone":"+55-71-98319-1355","sameAs":["https://instagram.com/gabriell.mrv"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1ee; --surface:#ffffff; --surface-2:#f4f7f4; --ink:#14211a; --muted:#5b6b60;
+  --green:#0a7a3d; --green-dark:#065c2c; --green-soft:#e3f2e7; --line:#d5ded6;
+  --shadow:0 18px 45px rgba(10,60,35,.14);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1510;--surface:#16211a;--surface-2:#1b2a20;--ink:#eef5ef;--muted:#a7b8ab;
+  --green:#2fbf71;--green-dark:#25a35e;--green-soft:#1d3325;--line:#2a3d30;--shadow:0 18px 45px rgba(0,0,0,.45)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;background:var(--bg);color:var(--ink);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,a,input,select,textarea{font:inherit}
+button,[role=button],select,input,textarea{min-height:44px}
+a{color:inherit}
+.wrap{max-width:620px;margin:0 auto;padding:0 18px 40px}
+@media(min-width:700px){.wrap{padding-top:28px}}
+.card{background:var(--surface);border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+/* HERO — foto grande desvanecendo no fundo, como no modelo */
+.hero{position:relative}
+.hero img.cover{width:100%;height:340px;object-fit:cover;display:block}
+.hero .fade{position:absolute;inset:auto 0 0 0;height:180px;background:linear-gradient(transparent,var(--surface))}
+.avatar{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);width:112px;height:112px;border-radius:50%;
+  background:linear-gradient(145deg,var(--green),var(--green-dark));color:#fff;display:grid;place-items:center;
+  font-family:"Playfair Display",serif;font-size:42px;font-weight:700;border:5px solid var(--surface);box-shadow:var(--shadow)}
+.badge{position:absolute;top:16px;left:16px;background:rgba(255,255,255,.92);color:#065c2c;font-weight:800;
+  font-size:12px;letter-spacing:.06em;padding:8px 12px;border-radius:999px}
+.identity{text-align:center;padding:26px 24px 6px}
+h1{font-family:"Playfair Display",serif;font-size:clamp(32px,8vw,44px);letter-spacing:.04em;margin:0;text-transform:uppercase;line-height:1.08}
+.role{margin:10px 0 0;font-weight:600;color:var(--muted);font-size:15px;line-height:1.5}
+.role strong{color:var(--green-dark)}
+@media(prefers-color-scheme:dark){.role strong{color:var(--green)}}
+.pitch{max-width:46ch;margin:14px auto 0;color:var(--muted);line-height:1.6;font-size:15.5px}
+.social{display:flex;justify-content:center;gap:14px;padding:20px 0 4px}
+.social a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--green-soft);
+  color:var(--green-dark);text-decoration:none;transition:transform .18s ease,background .18s ease}
+@media(prefers-color-scheme:dark){.social a{color:var(--green)}}
+.social a:hover{transform:translateY(-3px)}
+.social svg{width:24px;height:24px;fill:currentColor}
+/* BOTÕES — pílulas grandes centralizadas, como no modelo */
+.links{display:grid;gap:14px;padding:22px 22px 8px}
+.btn{display:flex;align-items:center;gap:14px;text-decoration:none;border:1.5px solid var(--line);
+  background:var(--surface-2);border-radius:999px;padding:16px 20px;min-height:68px;cursor:pointer;width:100%;
+  text-align:left;color:var(--ink);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px) scale(1.01);border-color:var(--green);box-shadow:0 10px 26px rgba(10,122,61,.16)}
+.btn:active{transform:scale(.99)}
+.btn .ic{flex:0 0 44px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green-soft);color:var(--green-dark)}
+@media(prefers-color-scheme:dark){.btn .ic{color:var(--green)}}
+.btn .ic svg{width:23px;height:23px;fill:currentColor}
+.btn b{display:block;font-size:15.5px;letter-spacing:.02em}
+.btn small{display:block;color:var(--muted);margin-top:2px;font-size:13px;line-height:1.35}
+.btn .arr{margin-left:auto;color:var(--muted);font-size:20px}
+.btn.primary{background:linear-gradient(135deg,var(--green),var(--green-dark));border-color:transparent;color:#fff}
+.btn.primary small{color:rgba(255,255,255,.85)}
+.btn.primary .ic{background:rgba(255,255,255,.18);color:#fff}
+.btn.primary .arr{color:rgba(255,255,255,.8)}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 22px 26px}
+.trust span{background:var(--green-soft);color:var(--green-dark);font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px}
+@media(prefers-color-scheme:dark){.trust span{color:var(--green)}}
+footer{text-align:center;color:var(--muted);font-size:13px;line-height:1.7;padding:22px 16px 6px}
+/* TELAS SECUNDÁRIAS */
+.view{display:none}
+.view.active{display:block;animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.view.active{animation:none}.btn,.social a{transition:none}}
+.subhead{display:flex;align-items:center;gap:14px;padding:22px 22px 6px}
+.back{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface-2);
+  color:var(--ink);cursor:pointer;font-size:20px}
+.subhead h2{font-family:"Playfair Display",serif;font-size:27px;margin:0;line-height:1.15}
+.subhead p{margin:4px 0 0;color:var(--muted);font-size:14px;line-height:1.5}
+.catalog{display:grid;gap:18px;padding:18px 22px 26px}
+.prop{border:1.5px solid var(--line);border-radius:22px;overflow:hidden;background:var(--surface)}
+.prop img{width:100%;height:205px;object-fit:cover;display:block}
+.prop .body{padding:18px}
+.prop .tag{display:inline-block;background:var(--green-soft);color:var(--green-dark);font-weight:800;font-size:11.5px;
+  letter-spacing:.05em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+@media(prefers-color-scheme:dark){.prop .tag{color:var(--green)}}
+.prop h3{margin:10px 0 4px;font-size:21px}
+.prop .loc{color:var(--green-dark);font-weight:700;font-size:14.5px;margin:0;line-height:1.45}
+@media(prefers-color-scheme:dark){.prop .loc{color:var(--green)}}
+.prop .tag{line-height:1.4}
+.prop ul{margin:12px 0;padding:0;list-style:none;display:grid;gap:6px;color:var(--muted);font-size:14px;line-height:1.45}
+.prop ul li::before{content:"✓ ";color:var(--green);font-weight:800}
+.price{font-size:15px;color:var(--muted)}
+.price b{font-size:23px;color:var(--ink)}
+.prop .actions{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:14px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--green),var(--green-dark));
+  color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 18px;border:0;cursor:pointer;min-height:50px}
+.cta:hover{filter:brightness(1.06)}
+.ghost{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:999px;
+  padding:13px 16px;text-decoration:none;font-weight:700;color:var(--ink);background:var(--surface-2);min-height:50px}
+.note{color:var(--muted);font-size:12.5px;line-height:1.6;padding:0 22px 26px;margin:0}
+/* CATÁLOGO — filtros e cards inspirados na apresentação da MRV */
+.aviso{margin:14px 22px 0;background:var(--green-soft);color:var(--green-dark);border-radius:14px;
+  padding:12px 14px;font-size:13.5px;font-weight:600;line-height:1.5}
+@media(prefers-color-scheme:dark){.aviso{color:var(--green)}}
+.filters{display:grid;gap:12px;padding:16px 22px 2px}
+.filters .row{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.fchip{border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:999px;
+  padding:9px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.fchip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.filters select{flex:1 1 180px;width:auto}
+.count{color:var(--muted);font-size:13.5px;margin:0}
+.cityhead{font-family:"Playfair Display",serif;font-size:23px;margin:8px 0 -4px}
+.prop .photo{position:relative}
+.prop .photo img{height:225px}
+.prop .urgent{position:absolute;top:12px;left:12px;background:#b3261e;color:#fff;font-weight:800;
+  font-size:12px;letter-spacing:.03em;padding:7px 11px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.prop .specs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.prop .specs span{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:6px 11px;font-size:13px;font-weight:600;color:var(--muted)}
+.price small{display:block;margin-top:2px}
+.delivery{margin:14px 0 4px;background:var(--green-soft);border-radius:14px;padding:12px 14px;line-height:1.45}
+.delivery .lbl{display:block;font-size:12.5px;font-weight:700;color:var(--muted)}
+.delivery b{display:block;font-size:18px;color:var(--green-dark);margin-top:1px}
+@media(prefers-color-scheme:dark){.delivery b{color:var(--green)}}
+.delivery small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px;line-height:1.5}
+.delivery.consultar b{color:var(--muted);font-size:16px}
+.prop .actions{grid-template-columns:1fr}
+.empty{color:var(--muted);text-align:center;padding:28px 10px;line-height:1.6}
+/* GALERIA DE FOTOS DO CARD */
+.gal{position:relative}
+.gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-slide{flex:0 0 100%;scroll-snap-align:start;position:relative;margin:0;cursor:zoom-in}
+.gal-slide img{width:100%;height:225px;object-fit:cover;display:block}
+.gal-slide.contain img{object-fit:contain;background:#fff}
+.gal-cap{position:absolute;left:12px;bottom:12px;max-width:58%;background:rgba(10,25,16,.72);color:#fff;
+  font-size:12.5px;font-weight:700;line-height:1.35;padding:6px 11px;border-radius:999px}
+.gal-count{position:absolute;top:12px;right:12px;background:rgba(10,25,16,.72);color:#fff;font-size:12.5px;
+  font-weight:800;padding:6px 11px;border-radius:999px}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;min-height:40px;border-radius:50%;
+  border:0;background:rgba(255,255,255,.92);color:#065c2c;font-size:22px;font-weight:800;line-height:1;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2}
+.gal-nav.prev{left:10px}.gal-nav.next{right:10px}
+.gal-nav:disabled{opacity:.35;cursor:default}
+.gal-dots{position:absolute;right:12px;bottom:16px;display:flex;gap:5px;z-index:2}
+.gal-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.gal-dots i.on{background:#fff;width:18px;border-radius:999px}
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(5,12,8,.97);display:none;flex-direction:column}
+.lightbox.open{display:flex}
+.lb-top{display:flex;align-items:center;gap:12px;padding:14px 16px;color:#fff}
+.lb-top b{font-size:16px;line-height:1.3}
+.lb-top span{color:rgba(255,255,255,.75);font-size:13.5px}
+.lb-close{margin-left:auto;flex:0 0 44px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:rgba(255,255,255,.14);color:#fff;font-size:22px;line-height:1}
+.lb-stage{flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-height:0;padding:0 8px}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px;background:#fff}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;
+  background:rgba(10,25,16,.55);color:#fff;font-size:26px;line-height:1;cursor:pointer;z-index:2}
+.lb-nav.prev{left:10px}.lb-nav.next{right:10px}
+.lb-cap{text-align:center;color:#fff;font-weight:700;font-size:15px;padding:14px 18px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.lb-cap small{display:block;color:rgba(255,255,255,.7);font-weight:500;font-size:13px;margin-top:3px}
+/* FAIXAS MCMV — legenda e etiquetas */
+.faixas{margin:14px 22px 0;border:1.5px solid var(--line);border-radius:18px;padding:16px;background:var(--surface-2)}
+.faixas h3{margin:0 0 4px;font-size:17px}
+.faixas>p{margin:0 0 12px;color:var(--muted);font-size:13.5px;line-height:1.55}
+.faixas .grid{display:grid;gap:10px}
+@media(min-width:560px){.faixas .grid{grid-template-columns:repeat(3,1fr)}}
+.faixas .fbox{border-radius:14px;padding:12px 13px;line-height:1.45}
+.faixas .fbox b{display:block;font-size:15px}
+.faixas .fbox span{display:block;font-size:13px;margin-top:3px}
+.f12{background:#dff2e4;color:#075c2c}.f3{background:#e1edf8;color:#174a73}
+.f4{background:#f0e7f7;color:#55306e}.facima{background:#eceff0;color:#46525a}
+@media(prefers-color-scheme:dark){
+  .f12{background:#1d3a28;color:#8fe3ae}.f3{background:#1c3044;color:#a9cff2}
+  .f4{background:#332544;color:#d8bdf2}.facima{background:#2b3338;color:#c3ccd1}
+}
+.mcmv{margin:12px 0 2px}
+.mcmv .tags{display:flex;flex-wrap:wrap;gap:7px}
+.mcmv .ftag{font-weight:800;font-size:12.5px;letter-spacing:.02em;padding:7px 11px;border-radius:999px}
+.mcmv small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;margin-top:7px}
+/* FORMULÁRIO */
+form{padding:16px 22px 28px;display:grid;gap:16px}
+label{display:grid;gap:7px;font-weight:700;font-size:14px}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;background:var(--surface-2);
+  color:var(--ink);padding:13px 14px;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:1px}
+.row2{display:grid;gap:16px}
+@media(min-width:540px){.row2{grid-template-columns:1fr 1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:999px;
+  padding:10px 16px;font-weight:700;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.err{color:#c62828;font-size:13.5px;font-weight:600;display:none}
+@media(prefers-color-scheme:dark){.err{color:#ff8a80}}
+/* Sugestão pela renda bruta */
+.sugestao{border:1.5px solid var(--line);border-radius:18px;padding:16px;background:var(--surface-2);display:grid;gap:12px}
+.sugestao .faixa-atual{border-radius:14px;padding:13px 14px;line-height:1.5}
+.sugestao .faixa-atual b{display:block;font-size:17px}
+.sugestao .faixa-atual span{display:block;font-size:13.5px;margin-top:2px}
+.sugestao p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+.sugestao .lista{display:grid;gap:9px}
+.sug{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:1.5px solid var(--line);
+  background:var(--surface);color:var(--ink);border-radius:16px;padding:10px;cursor:pointer}
+.sug img{width:64px;height:64px;border-radius:11px;object-fit:cover;flex:0 0 64px}
+.sug b{display:block;font-size:15px;line-height:1.3}
+.sug small{display:block;color:var(--muted);font-size:12.5px;line-height:1.45;margin-top:2px}
+.sug .check{margin-left:auto;flex:0 0 30px;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);
+  display:grid;place-items:center;font-weight:800;color:transparent}
+.sug[aria-pressed=true]{border-color:var(--green);box-shadow:0 0 0 2px var(--green-soft)}
+.sug[aria-pressed=true] .check{background:var(--green);border-color:var(--green);color:#fff}
+.sugestao .ver-todas{justify-self:start;background:none;border:0;padding:4px 0;color:var(--green-dark);
+  font-weight:800;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(prefers-color-scheme:dark){.sugestao .ver-todas{color:var(--green)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="card">
+
+  <!-- ===== PÁGINA PRINCIPAL (link na bio) ===== -->
+  <section class="view active" id="view-home" aria-label="Página principal">
+    <div class="hero">
+      <img class="cover" src="assets/img-002.svg" alt="Torres residenciais de empreendimento MRV em Salvador">
+      <span class="badge">MRV ENGENHARIA</span>
+      <div class="fade"></div>
+      <div class="avatar" role="img" aria-label="Gabriel Almeida">GA</div>
+    </div>
+    <div class="identity">
+      <h1>Gabriel Almeida</h1>
+      <p class="role">Consultor Imobiliário · <strong>MRV Engenharia</strong><br>CRECI 34409 — Salvador e Região Metropolitana · BA</p>
+      <p class="pitch">Te ajudo a sair do aluguel e conquistar seu apartamento próprio, com atendimento direto, simulação gratuita e acompanhamento do início à entrega das chaves.</p>
+      <div class="social">
+        <a id="soc-whats" href="#" target="_blank" rel="noopener" aria-label="WhatsApp de Gabriel Almeida" data-track="social_whatsapp">
+          <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.77 9.77 0 0 1-4.98-1.37l-.36-.21-3.7.97.99-3.6-.23-.37a9.76 9.76 0 1 1 8.29 4.58m0-21.56A11.8 11.8 0 0 0 2.1 17.9L.3 24.5l6.76-1.77A11.8 11.8 0 1 0 12.05.23"/></svg>
+        </a>
+        <a href="https://instagram.com/gabriell.mrv" target="_blank" rel="noopener" aria-label="Instagram @gabriell.mrv" data-track="social_instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0m0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84m0 10.15A4 4 0 1 1 16 12a4 4 0 0 1-4 3.99m7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="links" aria-label="Acessos principais">
+      <a class="btn primary" id="btn-whats" href="#" target="_blank" rel="noopener" data-track="whatsapp_principal">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.77 9.77 0 0 1-4.98-1.37l-.36-.21-3.7.97.99-3.6-.23-.37a9.76 9.76 0 1 1 8.29 4.58m0-21.56A11.8 11.8 0 0 0 2.1 17.9L.3 24.5l6.76-1.77A11.8 11.8 0 1 0 12.05.23"/></svg></span>
+        <span><b>FALAR COM GABRIEL NO WHATSAPP</b><small>Resposta rápida · (71) 98319-1355</small></span>
+        <span class="arr">›</span>
+      </a>
+      <button class="btn" type="button" data-goto="catalogo" data-track="abrir_catalogo">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3zm0 2.3L18.7 12H17v6h-2v-6H9v6H7v-6H5.3L12 5.3z"/></svg></span>
+        <span><b>EMPREENDIMENTOS DISPONÍVEIS</b><small>18 opções MRV em Salvador e Camaçari, com fotos, valores, localização e previsão de entrega</small></span>
+        <span class="arr">›</span>
+      </button>
+      <button class="btn" type="button" data-goto="encontrar" data-track="abrir_formulario">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg></span>
+        <span><b>ENCONTRAR MEU APARTAMENTO</b><small>Informe sua renda bruta e veja sua faixa MCMV e as opções para o seu perfil</small></span>
+        <span class="arr">›</span>
+      </button>
+      <a class="btn" href="https://instagram.com/gabriell.mrv" target="_blank" rel="noopener" data-track="instagram">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0m0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84m0 10.15A4 4 0 1 1 16 12a4 4 0 0 1-4 3.99m7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0"/></svg></span>
+        <span><b>INSTAGRAM</b><small>@gabriell.mrv · novidades e lançamentos</small></span>
+        <span class="arr">›</span>
+      </a>
+    </nav>
+    <div class="trust">
+      <span>Simulação gratuita</span><span>Minha Casa, Minha Vida</span><span>Use seu FGTS</span><span>Entrada facilitada</span>
+    </div>
+  </section>
+
+  <!-- ===== CATÁLOGO ===== -->
+  <section class="view" id="view-catalogo" aria-label="Empreendimentos disponíveis">
+    <div class="subhead">
+      <button class="back" type="button" data-goto="home" aria-label="Voltar">←</button>
+      <div><h2>Empreendimentos disponíveis</h2><p>18 empreendimentos MRV com unidades em Salvador e Camaçari, com região, valor e previsão de entrega de cada um. Arraste as fotos de cada card — ou toque para ampliar — e veja piscina, lazer, apartamento decorado e as plantas de meio e de ponta.</p></div>
+    </div>
+    <p class="aviso">Valores e disponibilidade de 18/12/2026. Previsões de entrega conforme tabela atualizada em 10/09/2026, com Vista do Atlântico (mai. de 2029) e Torres di Villa (dez. de 2029 — módulos 1 e 2) atualizados por Gabriel. Nenhum empreendimento será entregue em 2026. Tudo sujeito a alteração e confirmação da unidade.</p>
+    <div class="faixas" aria-label="Faixas de renda do Minha Casa, Minha Vida">
+      <h3>Qual é a sua faixa do Minha Casa, Minha Vida?</h3>
+      <p>Cada empreendimento traz a etiqueta da faixa correspondente ao valor das unidades dele. Quando o preço cruza o teto de uma faixa, aparecem duas etiquetas — depende da unidade escolhida.</p>
+      <div class="grid">
+        <div class="fbox f12"><b>Faixa 1 e 2</b><span>Renda bruta de R$ 2.550 a R$ 5.000</span><span>Imóvel de até R$ 270.000</span></div>
+        <div class="fbox f3"><b>Faixa 3</b><span>Renda bruta de R$ 5.000,01 a R$ 9.600</span><span>Imóvel de até R$ 400.000</span></div>
+        <div class="fbox f4"><b>Faixa 4</b><span>Renda bruta de R$ 9.600,01 a R$ 13.000</span><span>Imóvel de até R$ 600.000</span></div>
+      </div>
+      <p style="margin:12px 0 0">O enquadramento final depende do valor da unidade e da análise de renda e crédito. A etiqueta é uma referência para você se localizar — não é promessa de aprovação ou de subsídio.</p>
+    </div>
+    <div class="filters">
+      <input id="f-busca" type="search" placeholder="Buscar empreendimento ou região…" aria-label="Buscar empreendimento ou região">
+      <div class="row" id="f-cidade" role="group" aria-label="Filtrar por cidade">
+        <button class="fchip" type="button" data-cidade="" aria-pressed="true">Todas</button>
+        <button class="fchip" type="button" data-cidade="Salvador" aria-pressed="false">Salvador</button>
+        <button class="fchip" type="button" data-cidade="Camaçari" aria-pressed="false">Camaçari</button>
+      </div>
+      <div class="row">
+        <select id="f-regiao" aria-label="Filtrar por região">
+          <option value="">Todas as regiões</option>
+          <option value="Paralela" data-cidade="Salvador">Paralela (ao lado do Alphaville II) — Salvador</option>
+          <option value="Sussuarana/Mata Escura" data-cidade="Salvador">Sussuarana/Mata Escura — Salvador</option>
+          <option value="Piatã" data-cidade="Salvador">Piatã — Salvador</option>
+          <option value="Pituaçu" data-cidade="Salvador">Pituaçu — Salvador</option>
+          <option value="Jardim Cajazeiras/Pau da Lima" data-cidade="Salvador">Jardim Cajazeiras/Pau da Lima — Salvador</option>
+          <option value="Pernambués" data-cidade="Salvador">Pernambués — Salvador</option>
+          <option value="Rótula do Abacaxi" data-cidade="Salvador">Rótula do Abacaxi — Salvador</option>
+          <option value="Patamares" data-cidade="Salvador">Patamares — Salvador</option>
+          <option value="Stiep" data-cidade="Salvador">Stiep — Salvador</option>
+          <option value="Abrantes" data-cidade="Camaçari">Abrantes — Camaçari</option>
+        </select>
+      </div>
+      <div class="row">
+        <select id="f-faixa" aria-label="Filtrar por faixa de renda do Minha Casa, Minha Vida">
+          <option value="">Faixa MCMV: todas</option>
+          <option value="f12">Faixa 1 e 2 · renda até R$ 5.000</option>
+          <option value="f3">Faixa 3 · renda até R$ 9.600</option>
+          <option value="f4">Faixa 4 · renda até R$ 13.000</option>
+          <option value="facima">Acima do MCMV · imóvel acima de R$ 600 mil</option>
+        </select>
+      </div>
+      <div class="row">
+        <select id="f-entrega" aria-label="Filtrar por ano de previsão de entrega">
+          <option value="">Entrega: qualquer ano</option>
+          <option value="2027">Entrega em 2027</option>
+          <option value="2028">Entrega em 2028</option>
+          <option value="2029">Entrega em 2029</option>
+        </select>
+        <select id="f-ordem" aria-label="Ordenar catálogo">
+          <option value="preco">Ordenar: menor preço</option>
+          <option value="entrega">Ordenar: entrega mais próxima</option>
+        </select>
+      </div>
+      <p class="count" id="f-count" aria-live="polite"></p>
+    </div>
+    <div class="catalog" id="catalog"></div>
+    <p class="note">* Selos de “última unidade” e “estoque muito baixo” conforme o estoque de 18/12/2026. Faixas de valor e área interna são o mínimo e o máximo das unidades disponíveis naquela data; o valor final depende da unidade escolhida. Imagens ilustrativas dos empreendimentos. As previsões de entrega são estimativas (tabela de 10/09/2026; Vista do Atlântico: mai. de 2029; Torres di Villa: dez. de 2029, módulos 1 e 2, atualizados por Gabriel) e podem mudar conforme o bloco/módulo da unidade. As etiquetas de faixa do Minha Casa, Minha Vida são calculadas pelo valor das unidades (Faixa 1 e 2: imóvel até R$ 270.000; Faixa 3: até R$ 400.000; Faixa 4: até R$ 600.000; acima disso, fora do teto do programa) e o enquadramento depende da unidade e da análise de renda e crédito, sem promessa de aprovação ou subsídio. Confirme disponibilidade, condições, subsídios e prazos diretamente com Gabriel no WhatsApp.</p>
+  </section>
+
+  <!-- ===== FORMULÁRIO ===== -->
+  <section class="view" id="view-encontrar" aria-label="Encontrar meu apartamento">
+    <div class="subhead">
+      <button class="back" type="button" data-goto="home" aria-label="Voltar">←</button>
+      <div><h2>Encontrar meu apartamento</h2><p>Preencha rapidinho: suas respostas chegam prontas no WhatsApp do Gabriel.</p></div>
+    </div>
+    <form id="lead-form" novalidate>
+      <label>Seu nome
+        <input name="nome" type="text" autocomplete="name" placeholder="Como posso te chamar?" required>
+      </label>
+      <div class="row2">
+        <label>Seu WhatsApp
+          <input name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(71) 90000-0000" required>
+        </label>
+        <label>Cidade de interesse
+          <select name="cidade">
+            <option>Salvador</option>
+            <option>Abrantes</option>
+          </select>
+        </label>
+      </div>
+      <label>Renda bruta mensal da família <small>(soma de quem vai compor renda — é ela que define sua faixa do Minha Casa, Minha Vida)</small>
+        <input name="renda" id="renda-bruta" type="text" inputmode="numeric" autocomplete="off" placeholder="Ex.: R$ 4.500">
+      </label>
+      <div class="sugestao" id="sugestao" aria-live="polite">
+        <p><strong style="color:var(--ink)">Sua faixa do Minha Casa, Minha Vida aparece aqui.</strong><br>
+        Informe sua renda bruta mensal acima e a gente indica a faixa e os empreendimentos com unidades até o teto dela — Faixa 1 e 2 (renda de R$ 2.550 a R$ 5.000, imóvel até R$ 270.000), Faixa 3 (R$ 5.000,01 a R$ 9.600, até R$ 400.000) ou Faixa 4 (R$ 9.600,01 a R$ 13.000, até R$ 600.000). Toque nos empreendimentos que você gostar para marcá-los na mensagem.</p>
+      </div>
+      <label>Qual o valor ideal de parcela por mês? <small>(opcional)</small>
+        <input name="parcela" id="parcela-ideal" type="text" inputmode="numeric" autocomplete="off" placeholder="Ex.: R$ 1.500">
+      </label>
+      <label>Você tem FGTS para usar na entrada?
+        <span class="chips" id="fgts">
+          <button type="button" aria-pressed="true">Sim</button>
+          <button type="button" aria-pressed="false">Não</button>
+          <button type="button" aria-pressed="false">Não sei</button>
+        </span>
+      </label>
+      <label>Quer contar algo mais? <small>(opcional)</small>
+        <textarea name="mensagem" rows="3" placeholder="Ex.: quero perto do trabalho, tenho um valor de entrada, preciso me mudar até…"></textarea>
+      </label>
+      <p class="err" id="form-err" role="alert"></p>
+      <button class="cta" type="submit" data-track="enviar_formulario">Enviar para o WhatsApp do Gabriel</button>
+      <p class="note" style="padding:0">Ao enviar, o WhatsApp abre com sua mensagem pronta — é só apertar enviar por lá. Seus dados não ficam salvos nesta página.</p>
+    </form>
+  </section>
+
+</div>
+<footer>
+  <strong>Gabriel Almeida</strong> · Consultor Imobiliário — MRV Engenharia<br>
+  CRECI 34409 · Salvador e Região Metropolitana — BA<br>
+  WhatsApp (71) 98319-1355 · Instagram @gabriell.mrv
+</footer>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada do empreendimento">
+  <div class="lb-top"><div><b id="lb-nome"></b><br><span id="lb-count"></span></div>
+    <button class="lb-close" type="button" id="lb-close" aria-label="Fechar foto ampliada">✕</button></div>
+  <div class="lb-stage">
+    <button class="lb-nav prev" type="button" id="lb-prev" aria-label="Foto anterior">‹</button>
+    <img id="lb-img" src="assets/img-002.svg" alt="">
+    <button class="lb-nav next" type="button" id="lb-next" aria-label="Próxima foto">›</button>
+  </div>
+  <p class="lb-cap"><span id="lb-cap"></span><small>Arraste para o lado ou use as setas para ver mais fotos</small></p>
+</div>
+
+<script>
+/* ============================================================
+   CONFIGURAÇÃO — edite aqui textos, links e rastreamento.
+   Para ativar Google Analytics / Meta Pixel, cole os IDs abaixo.
+   ============================================================ */
+var CONFIG = {
+  whatsapp: "5571983191355",
+  instagram: "https://instagram.com/gabriell.mrv",
+  mensagemPadrao: "Olá, Gabriel! Vim pelo seu link na bio e quero saber mais sobre os apartamentos MRV em Salvador.",
+  GA_MEASUREMENT_ID: "",   // ex.: "G-XXXXXXXXXX"
+  META_PIXEL_ID: ""        // ex.: "123456789012345"
+};
+
+/* ---------- Catálogo: 18 empreendimentos com estoque em 18/12/2026 ----------
+   Fonte de valores/disponibilidade: resumo comercial de estoque de 18/12/2026.
+   Fotos: materiais oficiais de cada empreendimento (pasta MRV do Gabriel).
+   Regiões informadas pelo Gabriel (Sensia Urban=Stiep e Sensia Patamares=Patamares, pela MRV).
+   Previsões de entrega: tabela do Gabriel atualizada em 10/09/2026 (base Salesforce);
+   Vista do Atlântico mai/2029 e Torres di Villa dez/2029 (módulos 1 e 2) informados por ele em
+   21/12/2026; nenhum empreendimento será entregue em 2026 (Portal de Piatã: mai/2028).
+   entregaOrd/entregaAnos servem para ordenar e filtrar por ano.
+   Faixas MCMV (informadas pelo Gabriel): Faixa 1 e 2 = renda R$ 2.550 a R$ 5.000, imóvel até
+   R$ 270.000; Faixa 3 = renda R$ 5.000,01 a R$ 9.600, imóvel até R$ 400.000; Faixa 4 = renda
+   R$ 9.600,01 a R$ 13.000, imóvel até R$ 600.000. As etiquetas são calculadas pelo preço.
+   Galeria (fotos): imagens oficiais da pasta de cada empreendimento no Drive da MRV
+   (piscina, salão, gourmet, lazer, decorado, quarto e planta), com a foto de capa
+   mantida em img. Portal de Piatã e os Sensia vieram dos books oficiais das pastas.
+   Reserva das Flores usa só imagens nomeadas "Reserva" (as "Recanto das Flores" da
+   mesma pasta ficaram de fora). Para atualizar, edite os campos de cada item.
+   Plantas de meio e de ponta (21/12/2026): identificadas pelo mapa-chave/posição do
+   final no pavimento nos books oficiais (Sensia rotula "apto. meio/ponta" no book).
+   Golf 902 ponta/908 meio c/ varanda; Reserva da Mata 105 meio/106 ponta; Vista 905
+   meio c/ varanda/906 ponta; Bela Vista 908 meio/902 ponta; Reserva das Flores 701
+   meio/702 ponta (ambas c/ varanda); Portal 201 meio/203 ponta c/ varanda e suíte
+   (+ térreo privativa 001 mantida); Spazio Petrópolis 204 meio/203 ponta e Barão 505
+   meio/506 ponta (c/ varanda); Torres 1207 meio c/ varanda/1206 ponta c/ suíte e
+   varanda; Sensia Patamares meio 2Q suíte/ponta 3Q suíte; Sensia Urban meio/ponta 2Q
+   suíte. Parques (Monarcas, Príncipes, Condes, Duques) têm modelo tipo único de
+   41,40 m² espelhado — sem segunda planta. Solares de Abrantes têm dois modelos
+   (tipo sem varanda e com varanda), sem identificação meio/ponta no material —
+   legendas fiéis ao book, a confirmar com o Gabriel. */
+var EMPREENDIMENTOS = [
+  {nome:"Residencial Golf Riviera",cidade:"Salvador",regiao:"Jardim Cajazeiras/Pau da Lima",tip:"1Q/2Q",quartos:"1 e 2 quartos",area:"37,74 a 41,12 m²",min:251990,max:341990,entrega:"mai. de 2029",entregaOrd:202905,entregaAnos:[2029],img:"assets/img-003.svg",fotos:[["assets/img-004.svg","Piscina"],["assets/img-005.svg","Salão de festas"],["assets/img-006.svg","Espaço gourmet"],["assets/img-007.svg","Quadra"],["assets/img-008.svg","Living do apartamento decorado"],["assets/img-009.svg","Quarto do apartamento decorado"],["assets/img-010.svg","Planta de meio com varanda"],["assets/img-011.svg","Planta de ponta"]]},
+  {nome:"Parque dos Monarcas",cidade:"Salvador",regiao:"Paralela",ref:"ao lado do Alphaville II",tip:"2Q/2Q R",quartos:"2 quartos",area:"41,40 m²",min:262990,max:331990,entrega:"jul. de 2029",entregaOrd:202907,entregaAnos:[2029],img:"assets/img-012.svg",fotos:[["assets/img-013.svg","Piscina"],["assets/img-014.svg","Salão de festas"],["assets/img-015.svg","Espaço gourmet"],["assets/img-016.svg","Playground"],["assets/img-017.svg","Living do apartamento decorado"],["assets/img-018.svg","Quarto do apartamento decorado"],["assets/img-019.svg","Planta do apartamento tipo"]]},
+  {nome:"Residencial Reserva da Mata",cidade:"Salvador",regiao:"Sussuarana/Mata Escura",tip:"1Q/2Q",quartos:"1 e 2 quartos",area:"36,92 a 40,24 m²",min:262990,max:302990,entrega:"mai. de 2028",entregaOrd:202805,entregaAnos:[2028],img:"assets/img-020.svg",fotos:[["assets/img-021.svg","Piscina"],["assets/img-022.svg","Espaço gourmet com churrasqueira"],["assets/img-023.svg","Playground"],["assets/img-024.svg","Living do apartamento decorado"],["assets/img-025.svg","Quarto do apartamento decorado"],["assets/img-026.svg","Área privativa"],["assets/img-027.svg","Planta de meio"],["assets/img-028.svg","Planta de ponta"]]},
+  {nome:"Vista do Atlântico",cidade:"Salvador",regiao:"Pituaçu",tip:"1Q/2Q",quartos:"1 e 2 quartos",area:"37,74 a 41,12 m²",min:268990,max:337990,entrega:"mai. de 2029",entregaOrd:202905,entregaAnos:[2029],img:"assets/img-029.svg",fotos:[["assets/img-030.svg","Piscina"],["assets/img-031.svg","Salão de festas"],["assets/img-032.svg","Espaço gourmet"],["assets/img-033.svg","Playground"],["assets/img-034.svg","Living do apartamento decorado"],["assets/img-035.svg","Quarto do apartamento decorado"],["assets/img-036.svg","Planta de meio com varanda"],["assets/img-037.svg","Planta de ponta"]]},
+  {nome:"Parque dos Príncipes",cidade:"Salvador",regiao:"Paralela",ref:"ao lado do Alphaville II",tip:"2Q",quartos:"2 quartos",area:"41,40 m²",min:275990,max:275990,entrega:"abr. de 2028",entregaOrd:202804,entregaAnos:[2028],img:"assets/img-038.svg",fotos:[["assets/img-039.svg","Piscina"],["assets/img-040.svg","Salão de festas"],["assets/img-041.svg","Espaço gourmet"],["assets/img-042.svg","Playground"],["assets/img-043.svg","Living do apartamento decorado"],["assets/img-044.svg","Quarto do apartamento decorado"],["assets/img-045.svg","Planta do apartamento tipo"]],selo:"Última unidade*"},
+  {nome:"Bela Vista Residencial",cidade:"Salvador",regiao:"Pernambués",tip:"2Q",quartos:"2 quartos",area:"36,93 a 40,24 m²",min:293990,max:389990,entrega:"mar. de 2029",entregaOrd:202903,entregaAnos:[2029],img:"assets/img-046.svg",fotos:[["assets/img-047.svg","Piscina"],["assets/img-048.svg","Salão de festas"],["assets/img-049.svg","Espaço gourmet"],["assets/img-050.svg","Playground"],["assets/img-051.svg","Living do apartamento decorado"],["assets/img-052.svg","Quarto do apartamento decorado"],["assets/img-053.svg","Planta de meio"],["assets/img-054.svg","Planta de ponta"]]},
+  {nome:"Parque dos Condes",cidade:"Salvador",regiao:"Paralela",ref:"ao lado do Alphaville II",tip:"2Q",quartos:"2 quartos",area:"41,40 m²",min:293990,max:309990,entrega:"ago. de 2028",entregaOrd:202808,entregaAnos:[2028],img:"assets/img-055.svg",fotos:[["assets/img-056.svg","Piscina"],["assets/img-057.svg","Salão de festas"],["assets/img-058.svg","Espaço gourmet"],["assets/img-059.svg","Playground"],["assets/img-060.svg","Living do apartamento decorado"],["assets/img-061.svg","Quarto do apartamento decorado"],["assets/img-062.svg","Planta do apartamento tipo"]]},
+  {nome:"Reserva das Flores",cidade:"Salvador",regiao:"Jardim Cajazeiras/Pau da Lima",tip:"1Q/2Q",quartos:"1 e 2 quartos",area:"41,53 a 45,73 m²",min:302975,max:333973,entrega:"jun. de 2028",entregaOrd:202806,entregaAnos:[2028],img:"assets/img-001.svg",fotos:[["assets/img-063.svg","Sala do apartamento decorado"],["assets/img-064.svg","Quarto do apartamento decorado"],["assets/img-065.svg","Varanda"],["assets/img-066.svg","Área privativa"],["assets/img-067.svg","Planta de meio com varanda"],["assets/img-068.svg","Planta de ponta com varanda"],["assets/img-069.svg","Implantação do empreendimento"]]},
+  {nome:"Portal de Piatã",cidade:"Salvador",regiao:"Piatã",tip:"2Q/2Q S",quartos:"2 quartos",area:"40,49 a 45,89 m²",min:302990,max:437990,entrega:"mai. de 2028",entregaOrd:202805,entregaAnos:[2028],img:"assets/img-070.svg",fotos:[["assets/img-071.svg","Piscina"],["assets/img-072.svg","Espaço gourmet"],["assets/img-073.svg","Salão de festas"],["assets/img-074.svg","Playground e quadra"],["assets/img-075.svg","Living do apartamento decorado"],["assets/img-076.svg","Quarto do apartamento decorado"],["assets/img-077.svg","Planta de meio"],["assets/img-078.svg","Planta de ponta com varanda e suíte"],["assets/img-079.svg","Planta com área privativa (térreo)"]],selo:"Estoque muito baixo*"},
+  {nome:"Parque dos Duques",cidade:"Salvador",regiao:"Paralela",ref:"ao lado do Alphaville II",tip:"2Q",quartos:"2 quartos",area:"41,40 m²",min:310990,max:310990,entrega:"jan. de 2027",entregaOrd:202701,entregaAnos:[2027],img:"assets/img-080.svg",fotos:[["assets/img-081.svg","Piscina"],["assets/img-082.svg","Salão de festas"],["assets/img-083.svg","Espaço gourmet"],["assets/img-084.svg","Playground"],["assets/img-085.svg","Living do apartamento decorado"],["assets/img-086.svg","Quarto do apartamento decorado"],["assets/img-087.svg","Planta 3D do apartamento tipo"]],selo:"Última unidade*"},
+  {nome:"Spazio Petrópolis",cidade:"Salvador",regiao:"Paralela",ref:"ao lado do Alphaville II",tip:"2Q/2Q R",quartos:"2 quartos",area:"41,70 a 45,27 m²",min:315990,max:362990,entrega:"mar. de 2029",entregaOrd:202903,entregaAnos:[2029],img:"assets/img-088.svg",fotos:[["assets/img-089.svg","Piscina"],["assets/img-090.svg","Salão de festas"],["assets/img-091.svg","Espaço gourmet"],["assets/img-092.svg","Playground"],["assets/img-093.svg","Living do apartamento decorado"],["assets/img-094.svg","Quarto do apartamento decorado"],["assets/img-095.svg","Planta de meio com varanda"],["assets/img-096.svg","Planta de ponta com varanda"]]},
+  {nome:"Spazio Barão do Rio Branco",cidade:"Salvador",regiao:"Paralela",ref:"ao lado do Alphaville II",tip:"2Q/2Q R",quartos:"2 quartos",area:"41,70 a 45,27 m²",min:317990,max:388990,entrega:"ago. de 2029",entregaOrd:202908,entregaAnos:[2029],img:"assets/img-097.svg",fotos:[["assets/img-098.svg","Piscina"],["assets/img-099.svg","Salão de festas"],["assets/img-100.svg","Espaço gourmet"],["assets/img-101.svg","Espaço kids"],["assets/img-102.svg","Living do apartamento decorado"],["assets/img-103.svg","Quarto do apartamento decorado"],["assets/img-104.svg","Planta de meio com varanda"],["assets/img-105.svg","Planta de ponta com varanda"]]},
+  {nome:"Torres di Villa",cidade:"Salvador",regiao:"Rótula do Abacaxi",tip:"1Q/2Q/2Q S",quartos:"1 e 2 quartos",area:"40,00 a 43,69 m²",min:318990,max:384990,entrega:"dez. de 2029",entregaDetalhe:"Módulos 1 e 2.",entregaOrd:202912,entregaAnos:[2029],img:"assets/img-002.svg",fotos:[["assets/img-106.svg","Piscina"],["assets/img-107.svg","Espaço gourmet"],["assets/img-108.svg","Quadra"],["assets/img-109.svg","Playground"],["assets/img-110.svg","Living do apartamento decorado"],["assets/img-111.svg","Quarto do apartamento decorado"],["assets/img-112.svg","Planta de meio com varanda"],["assets/img-113.svg","Planta de ponta com suíte e varanda"]]},
+  {nome:"Sensia Patamares",cidade:"Salvador",regiao:"Patamares",tip:"2Q S/3Q S",quartos:"2 e 3 quartos",area:"54,80 a 69,56 m²",min:583990,max:1065990,entrega:"mai. de 2028",entregaOrd:202805,entregaAnos:[2028],img:"assets/img-114.svg",fotos:[["assets/img-115.svg","Piscina"],["assets/img-116.svg","Salão de festas"],["assets/img-117.svg","Portaria"],["assets/img-118.svg","Playground"],["assets/img-119.svg","Living do apartamento decorado"],["assets/img-120.svg","Quarto do apartamento decorado"],["assets/img-121.svg","Planta de meio — 2 quartos com suíte"],["assets/img-122.svg","Planta de ponta — 3 quartos com suíte"]]},
+  {nome:"Sensia Urban",cidade:"Salvador",regiao:"Stiep",tip:"2Q S",quartos:"2 quartos",area:"54,59 a 56,33 m²",min:599990,max:783990,entrega:"jan. de 2028",entregaOrd:202801,entregaAnos:[2028],img:"assets/img-123.svg",fotos:[["assets/img-124.svg","Piscina"],["assets/img-125.svg","Salão de festas"],["assets/img-126.svg","Academia"],["assets/img-127.svg","Quadra gramada"],["assets/img-128.svg","Living do apartamento decorado"],["assets/img-129.svg","Suíte do apartamento decorado"],["assets/img-130.svg","Planta de meio — 2 quartos com suíte"],["assets/img-131.svg","Planta de ponta — 2 quartos com suíte"]]},
+  {nome:"Solar das Amendoeiras",cidade:"Camaçari",regiao:"Abrantes",tip:"2Q/2Q R",quartos:"2 quartos",area:"38,40 a 41,60 m²",min:247990,max:282990,entrega:"mai. a jul. de 2029",entregaDetalhe:"Conforme o bloco — blocos 1 a 8: mai/29 · blocos 11 a 22: jul/29.",entregaOrd:202905,entregaAnos:[2029],img:"assets/img-132.svg",fotos:[["assets/img-133.svg","Piscina"],["assets/img-134.svg","Espaço gourmet"],["assets/img-135.svg","Playground"],["assets/img-136.svg","Living do apartamento decorado"],["assets/img-137.svg","Quarto do apartamento decorado"],["assets/img-138.svg","Varanda gourmet"],["assets/img-139.svg","Planta tipo (sem varanda)"],["assets/img-140.svg","Planta com varanda"]]},
+  {nome:"Solar dos Cajueiros",cidade:"Camaçari",regiao:"Abrantes",tip:"2Q/2Q R",quartos:"2 quartos",area:"38,40 a 41,60 m²",min:250990,max:300990,entrega:"ago. a out. de 2028",entregaDetalhe:"Conforme o bloco — blocos 1 a 8: ago/28 · blocos 9 a 12, 19 e 20: ago/28 · blocos 13 a 18 e 21: out/28.",entregaOrd:202808,entregaAnos:[2028],img:"assets/img-141.svg",fotos:[["assets/img-142.svg","Piscina"],["assets/img-143.svg","Salão de festas"],["assets/img-144.svg","Espaço gourmet com churrasqueira"],["assets/img-145.svg","Brinquedoteca"],["assets/img-146.svg","Sala do apartamento decorado"],["assets/img-147.svg","Quarto do apartamento decorado"],["assets/img-148.svg","Planta tipo (sem varanda)"],["assets/img-149.svg","Planta com varanda"]]},
+  {nome:"Solar das Amoreiras",cidade:"Camaçari",regiao:"Abrantes",tip:"2Q",quartos:"2 quartos",area:"38,40 m²",min:302990,max:302990,entrega:"jan. a jun. de 2027",entregaDetalhe:"Conforme o bloco — blocos 1 a 8: jan/27 · blocos 17 a 20: mai/27 · blocos 9 a 16: jun/27.",entregaOrd:202701,entregaAnos:[2027],img:"assets/img-150.svg",fotos:[["assets/img-151.svg","Piscina"],["assets/img-152.svg","Salão de festas"],["assets/img-153.svg","Espaço gourmet"],["assets/img-154.svg","Playground"],["assets/img-155.svg","Living do apartamento decorado"],["assets/img-156.svg","Quarto do apartamento decorado"],["assets/img-157.svg","Planta tipo (sem varanda)"],["assets/img-158.svg","Planta com varanda"]],selo:"Última unidade*"}
+];
+
+/* ---------- Rastreamento de cliques (GA4 + Meta Pixel, se configurados) ---------- */
+window.dataLayer = window.dataLayer || [];
+function track(evento, dados) {
+  var payload = Object.assign({ event: evento, pagina: location.hash || "#home" }, dados || {});
+  window.dataLayer.push(payload);
+  if (window.gtag) gtag("event", evento, dados || {});
+  if (window.fbq) fbq("trackCustom", evento, dados || {});
+}
+if (CONFIG.GA_MEASUREMENT_ID) {
+  var gs = document.createElement("script");
+  gs.async = true;
+  gs.src = "https://www.googletagmanager.com/gtag/js?id=" + CONFIG.GA_MEASUREMENT_ID;
+  document.head.appendChild(gs);
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date()); gtag("config", CONFIG.GA_MEASUREMENT_ID);
+}
+if (CONFIG.META_PIXEL_ID) {
+  !function (f, b, e, v, n, t, s) {
+    if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+    t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+  }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", CONFIG.META_PIXEL_ID); fbq("track", "PageView");
+}
+document.addEventListener("click", function (e) {
+  var el = e.target.closest("[data-track]");
+  if (el) track("clique_" + el.getAttribute("data-track"));
+});
+
+/* ---------- WhatsApp ---------- */
+function whatsLink(texto) {
+  return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(texto);
+}
+document.getElementById("btn-whats").href = whatsLink(CONFIG.mensagemPadrao);
+document.getElementById("soc-whats").href = whatsLink(CONFIG.mensagemPadrao);
+
+/* ---------- Catálogo (busca + filtros por cidade e preço) ---------- */
+function brl(v){return "R$ "+v.toLocaleString("pt-BR");}
+function slug(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"_");}
+/* Faixas do Minha Casa, Minha Vida informadas pelo Gabriel */
+var FAIXAS=[
+  {id:"f12",rotulo:"Faixa 1 e 2",rendaMin:2550,rendaMax:5000,rendaTxt:"R$ 2.550 a R$ 5.000",teto:270000},
+  {id:"f3",rotulo:"Faixa 3",rendaMin:5000.01,rendaMax:9600,rendaTxt:"R$ 5.000,01 a R$ 9.600",teto:400000},
+  {id:"f4",rotulo:"Faixa 4",rendaMin:9600.01,rendaMax:13000,rendaTxt:"R$ 9.600,01 a R$ 13.000",teto:600000}
+];
+/* Etiquetas de um empreendimento, pelo valor das unidades:
+   cruza o teto de uma faixa => mostra as duas, porque depende da unidade. */
+function faixasDoImovel(p){
+  var out=[];
+  if(p.min<=270000)out.push(FAIXAS[0]);
+  if(p.min<=400000&&p.max>270000)out.push(FAIXAS[1]);
+  if(p.min<=600000&&p.max>400000)out.push(FAIXAS[2]);
+  if(p.max>600000)out.push({id:"facima",rotulo:"Acima do MCMV",rendaTxt:"unidades acima de R$ 600.000",teto:null});
+  return out;
+}
+function faixaDaRenda(renda){
+  if(!renda||renda<2550)return null;
+  for(var i=0;i<FAIXAS.length;i++)if(renda<=FAIXAS[i].rendaMax)return FAIXAS[i];
+  return "acima";
+}
+var filtro={busca:"",cidade:"",regiao:"",entrega:"",faixa:"",ordem:"preco"};
+function cardHTML(p){
+  var fxs=faixasDoImovel(p);
+  var faixaTxt=fxs.map(function(f){return f.id==="facima"?"unidades acima do teto do MCMV":f.rotulo+" do MCMV";}).join(" / ");
+  var entregaTxt=p.entrega==="consultar"?"":", com previsão de entrega em "+p.entrega+(p.entregaDetalhe?" ("+p.entregaDetalhe.replace(/\.$/,"")+")":"");
+  var msg="Olá, Gabriel! Tenho interesse no "+p.nome+" ("+p.regiao+", "+p.cidade+"/BA), anunciado a partir de "+brl(p.min)+" ("+faixaTxt+")"+entregaTxt+". Pode me confirmar disponibilidade"+(p.entrega==="consultar" ?", a previsão de entrega":"")+", enquadramento na faixa e condições?";
+  var mcmvHTML='<div class="mcmv"><div class="tags">'
+    +fxs.map(function(f){return '<span class="ftag '+f.id+'">'+(f.id==="facima"?"Acima do MCMV":"MCMV · "+f.rotulo)+"</span>";}).join("")
+    +"</div><small>"
+    +fxs.map(function(f){return f.id==="facima"
+        ?"Há unidades acima de R$ 600.000, fora do teto do Minha Casa, Minha Vida."
+        :f.rotulo+": renda bruta de "+f.rendaTxt+" · imóvel até "+brl(f.teto)+".";}).join(" ")
+    +(fxs.length>1?" O enquadramento depende do valor da unidade escolhida.":"")
+    +"</small></div>";
+  var entregaHTML='<div class="delivery'+(p.entrega==="consultar"?" consultar":"")+'"><span class="lbl">Previsão de entrega</span><b>'
+    +(p.entrega==="consultar"?"Consultar com o Gabriel":p.entrega)+"</b>"
+    +(p.entregaDetalhe?"<small>"+p.entregaDetalhe+"</small>":"")+"</div>";
+  var preco=p.max>p.min
+    ? 'a partir de <b>'+brl(p.min)+'</b><small>unidades de até '+brl(p.max)+' em 18/12/2026</small>'
+    : '<b>'+brl(p.min)+'</b><small>valor em 18/12/2026</small>';
+  var fotos=[{src:p.img,cap:"Fachada"}].concat((p.fotos||[]).map(function(f){return{src:f[0],cap:f[1]};}));
+  var galHTML='<div class="photo gal" data-nome="'+p.nome+'"><div class="gal-track" aria-label="Fotos do '+p.nome+'">'
+    +fotos.map(function(f,i){
+      var contain=/Planta|Implantação/.test(f.cap)?" contain":"";
+      return '<figure class="gal-slide'+contain+'" data-idx="'+i+'" role="button" tabindex="0" aria-label="Ampliar foto: '+f.cap+' do '+p.nome+'">'
+        +'<img src="'+f.src+'" alt="'+f.cap+' do empreendimento '+p.nome+', da MRV, em '+p.regiao+', '+p.cidade+'" loading="lazy" decoding="async">'
+        +'<figcaption class="gal-cap">'+f.cap+'</figcaption></figure>';
+    }).join("")
+    +'</div>'
+    +(p.selo?'<span class="urgent">'+p.selo+'</span>':"")
+    +'<span class="gal-count">1/'+fotos.length+'</span>'
+    +'<button class="gal-nav prev" type="button" aria-label="Foto anterior do '+p.nome+'" disabled>‹</button>'
+    +'<button class="gal-nav next" type="button" aria-label="Próxima foto do '+p.nome+'">›</button>'
+    +'<span class="gal-dots" aria-hidden="true">'+fotos.map(function(_,i){return '<i'+(i===0?' class="on"':"")+'></i>';}).join("")+'</span>'
+    +'</div>';
+  return '<article class="prop">'+galHTML
+    +'<div class="body"><span class="tag">'+p.regiao+' · '+p.cidade+'</span>'
+    +"<h3>"+p.nome+'</h3><p class="loc">📍 '+p.regiao+(p.ref?" ("+p.ref+")":"")+' — '+p.cidade+'/BA</p>'
+    +'<div class="specs"><span>🛏 '+p.quartos+' ('+p.tip+')</span><span>📐 '+p.area+'</span></div>'
+    +entregaHTML
+    +'<p class="price">'+preco+"</p>"
+    +mcmvHTML
+    +'<div class="actions"><a class="cta" target="_blank" rel="noopener" data-track="catalogo_whatsapp_'+slug(p.nome)+'" href="'+whatsLink(msg)+'">Tenho interesse</a></div>'
+    +"</div></article>";
+}
+function renderCatalogo(){
+  var lista=EMPREENDIMENTOS.filter(function(p){
+    if(filtro.cidade&&p.cidade!==filtro.cidade)return false;
+    if(filtro.regiao&&p.regiao!==filtro.regiao)return false;
+    if(filtro.entrega==="consultar"&&p.entrega!=="consultar")return false;
+    if(filtro.entrega&&filtro.entrega!=="consultar"&&p.entregaAnos.indexOf(+filtro.entrega)<0)return false;
+    if(filtro.faixa&&!faixasDoImovel(p).some(function(f){return f.id===filtro.faixa;}))return false;
+    if(filtro.busca&&slug(p.nome+" "+p.regiao+" "+p.cidade+" entrega "+p.entrega+" "+faixasDoImovel(p).map(function(f){return f.rotulo;}).join(" ")).indexOf(slug(filtro.busca))<0)return false;
+    return true;
+  }).sort(function(a,b){
+    if(filtro.ordem==="entrega"){
+      var ao=a.entregaOrd===null?999999:a.entregaOrd, bo=b.entregaOrd===null?999999:b.entregaOrd;
+      return ao-bo||a.min-b.min;
+    }
+    return a.min-b.min;
+  });
+  var html="";
+  ["Salvador","Camaçari"].forEach(function(cidade){
+    var grupo=lista.filter(function(p){return p.cidade===cidade;});
+    if(!grupo.length)return;
+    html+='<h3 class="cityhead">'+cidade+' <small style="font-family:Archivo,sans-serif;font-size:14px;color:var(--muted)">· '+grupo.length+(grupo.length>1?" empreendimentos":" empreendimento")+"</small></h3>"
+      +grupo.map(cardHTML).join("");
+  });
+  document.getElementById("catalog").innerHTML=html||'<p class="empty">Nenhum empreendimento encontrado com esses filtros.<br>Limpe a busca ou fale com o Gabriel no WhatsApp.</p>';
+  document.getElementById("f-count").textContent=lista.length+(lista.length===1?" empreendimento encontrado":" empreendimentos encontrados");
+}
+document.getElementById("f-busca").addEventListener("input",function(e){filtro.busca=e.target.value.trim();renderCatalogo();});
+document.getElementById("f-entrega").addEventListener("change",function(e){filtro.entrega=e.target.value;track("catalogo_filtro_entrega",{ano:filtro.entrega||"todos"});renderCatalogo();});
+document.getElementById("f-ordem").addEventListener("change",function(e){filtro.ordem=e.target.value;track("catalogo_ordenar",{ordem:filtro.ordem});renderCatalogo();});
+document.getElementById("f-faixa").addEventListener("change",function(e){filtro.faixa=e.target.value;track("catalogo_filtro_faixa_mcmv",{faixa:filtro.faixa||"todas"});renderCatalogo();});
+document.getElementById("f-regiao").addEventListener("change",function(e){
+  filtro.regiao=e.target.value;
+  var opt=e.target.selectedOptions[0], dc=opt?opt.getAttribute("data-cidade"):"";
+  if(dc){filtro.cidade=dc;
+    document.querySelectorAll("#f-cidade .fchip").forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-cidade")===dc?"true":"false");});}
+  track("catalogo_filtro_regiao",{regiao:filtro.regiao||"todas"});renderCatalogo();
+});
+document.querySelectorAll("#f-cidade .fchip").forEach(function(b){
+  b.addEventListener("click",function(){
+    filtro.cidade=b.getAttribute("data-cidade");
+    var sel=document.getElementById("f-regiao"), opt=sel.selectedOptions[0];
+    if(filtro.cidade&&opt&&opt.getAttribute("data-cidade")&&opt.getAttribute("data-cidade")!==filtro.cidade){
+      filtro.regiao="";sel.value="";}
+    document.querySelectorAll("#f-cidade .fchip").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+    track("catalogo_filtro_cidade",{cidade:filtro.cidade||"todas"});renderCatalogo();
+  });
+});
+renderCatalogo();
+
+/* ---------- Galeria de fotos dos cards + lightbox ---------- */
+function fotosDoNome(nome){
+  var p=EMPREENDIMENTOS.filter(function(x){return x.nome===nome;})[0];
+  if(!p)return[];
+  return [{src:p.img,cap:"Fachada"}].concat((p.fotos||[]).map(function(f){return{src:f[0],cap:f[1]};}));
+}
+function galAtual(gal){
+  var track=gal.querySelector(".gal-track");
+  return Math.round(track.scrollLeft/track.clientWidth);
+}
+function galSync(gal){
+  var track=gal.querySelector(".gal-track"), total=track.children.length, i=galAtual(gal);
+  gal.querySelector(".gal-count").textContent=(i+1)+"/"+total;
+  gal.querySelector(".gal-nav.prev").disabled=i<=0;
+  gal.querySelector(".gal-nav.next").disabled=i>=total-1;
+  gal.querySelectorAll(".gal-dots i").forEach(function(d,j){d.classList.toggle("on",j===i);});
+}
+var catalogEl=document.getElementById("catalog");
+catalogEl.addEventListener("scroll",function(e){
+  if(e.target.classList&&e.target.classList.contains("gal-track"))galSync(e.target.closest(".gal"));
+},true);
+catalogEl.addEventListener("click",function(e){
+  var nav=e.target.closest(".gal-nav");
+  if(nav){
+    var gal=nav.closest(".gal"), track=gal.querySelector(".gal-track");
+    var i=galAtual(gal)+(nav.classList.contains("next")?1:-1);
+    track.scrollTo({left:i*track.clientWidth,behavior:"smooth"});
+    return;
+  }
+  var slide=e.target.closest(".gal-slide");
+  if(slide)abrirLightbox(slide.closest(".gal").getAttribute("data-nome"),+slide.getAttribute("data-idx"));
+});
+catalogEl.addEventListener("keydown",function(e){
+  var slide=e.target.closest?e.target.closest(".gal-slide"):null;
+  if(slide&&(e.key==="Enter"||e.key===" ")){e.preventDefault();
+    abrirLightbox(slide.closest(".gal").getAttribute("data-nome"),+slide.getAttribute("data-idx"));}
+});
+var lb={nome:"",idx:0,fotos:[]};
+var lbEl=document.getElementById("lightbox");
+function lbSync(){
+  var f=lb.fotos[lb.idx];if(!f)return;
+  var img=document.getElementById("lb-img");
+  img.src=f.src;img.alt=f.cap+" do empreendimento "+lb.nome;
+  document.getElementById("lb-nome").textContent=lb.nome;
+  document.getElementById("lb-count").textContent="Foto "+(lb.idx+1)+" de "+lb.fotos.length;
+  document.getElementById("lb-cap").textContent=f.cap;
+}
+function abrirLightbox(nome,idx){
+  lb={nome:nome,idx:idx,fotos:fotosDoNome(nome)};
+  lbSync();lbEl.classList.add("open");
+  document.body.style.overflow="hidden";
+  document.getElementById("lb-close").focus();
+  track("galeria_ampliar",{empreendimento:nome,foto:idx+1});
+}
+function fecharLightbox(){lbEl.classList.remove("open");document.body.style.overflow="";}
+function lbIr(delta){
+  lb.idx=(lb.idx+delta+lb.fotos.length)%lb.fotos.length;lbSync();
+}
+document.getElementById("lb-close").addEventListener("click",fecharLightbox);
+document.getElementById("lb-prev").addEventListener("click",function(){lbIr(-1);});
+document.getElementById("lb-next").addEventListener("click",function(){lbIr(1);});
+lbEl.addEventListener("click",function(e){if(e.target===lbEl||e.target.classList.contains("lb-stage"))fecharLightbox();});
+document.addEventListener("keydown",function(e){
+  if(!lbEl.classList.contains("open"))return;
+  if(e.key==="Escape")fecharLightbox();
+  if(e.key==="ArrowRight")lbIr(1);
+  if(e.key==="ArrowLeft")lbIr(-1);
+});
+var lbTouchX=null;
+lbEl.addEventListener("touchstart",function(e){lbTouchX=e.touches[0].clientX;},{passive:true});
+lbEl.addEventListener("touchend",function(e){
+  if(lbTouchX===null)return;
+  var dx=e.changedTouches[0].clientX-lbTouchX;lbTouchX=null;
+  if(Math.abs(dx)>45)lbIr(dx<0?1:-1);
+},{passive:true});
+
+/* ---------- Navegação entre telas (hash) ---------- */
+var VIEWS = { home: "view-home", catalogo: "view-catalogo", encontrar: "view-encontrar" };
+function show(name) {
+  if (!VIEWS[name]) name = "home";
+  Object.keys(VIEWS).forEach(function (k) {
+    document.getElementById(VIEWS[k]).classList.toggle("active", k === name);
+  });
+  window.scrollTo({ top: 0 });
+  track("visualizou_" + name);
+}
+function fromHash() { show((location.hash || "#home").slice(1)); }
+document.querySelectorAll("[data-goto]").forEach(function (el) {
+  el.addEventListener("click", function () { location.hash = el.getAttribute("data-goto"); });
+});
+window.addEventListener("hashchange", fromHash);
+fromHash();
+
+/* ---------- Formulário → WhatsApp ---------- */
+function chipGroup(id, aoMudar) {
+  var box = document.getElementById(id);
+  box.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    box.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    if (aoMudar) aoMudar();
+  });
+  return function () { var s = box.querySelector('[aria-pressed="true"]'); return s ? s.textContent.trim() : ""; };
+}
+var getFgts = chipGroup("fgts");
+
+/* Renda bruta -> faixa MCMV -> empreendimentos sugeridos */
+var rendaValor = 0, selecionados = {}, sugestoesExibidas = [], faixaAtual = null;
+var caixaSugestao = document.getElementById("sugestao");
+var sugestaoInicial = caixaSugestao.innerHTML;
+var campoRenda = document.getElementById("renda-bruta");
+var campoCidade = document.querySelector('#lead-form select[name="cidade"]');
+campoRenda.addEventListener("input", function () {
+  var digitos = campoRenda.value.replace(/\D/g, "").slice(0, 7);
+  rendaValor = digitos ? parseInt(digitos, 10) : 0;
+  campoRenda.value = rendaValor ? "R$ " + rendaValor.toLocaleString("pt-BR") : "";
+  renderSugestao();
+});
+campoCidade.addEventListener("change", renderSugestao);
+
+/* Parcela ideal (opcional): só máscara monetária; não filtra sugestões
+   nem bloqueia o envio. */
+var parcelaValor = 0;
+var campoParcela = document.getElementById("parcela-ideal");
+campoParcela.addEventListener("input", function () {
+  var digitos = campoParcela.value.replace(/\D/g, "").slice(0, 7);
+  parcelaValor = digitos ? parseInt(digitos, 10) : 0;
+  campoParcela.value = parcelaValor ? "R$ " + parcelaValor.toLocaleString("pt-BR") : "";
+});
+
+/* No formulário, as únicas cidades oferecidas são Salvador e Abrantes.
+   Abrantes corresponde aos três Solares (região Abrantes no catálogo). */
+function filtroDaCidadeEscolhida() {
+  return campoCidade.value === "Abrantes" ? { regiao: "Abrantes" } : { cidade: "Salvador" };
+}
+function localizacaoExibida(p) {
+  return p.regiao === "Abrantes" ? "Abrantes/BA" : p.regiao + " — " + p.cidade + "/BA";
+}
+function compativeis(teto, aplicarRegiao) {
+  var rf = aplicarRegiao ? filtroDaCidadeEscolhida() : {};
+  return EMPREENDIMENTOS.filter(function (p) {
+    if (teto && p.min > teto) return false;
+    if (rf.cidade && p.cidade !== rf.cidade) return false;
+    if (rf.regiao && p.regiao !== rf.regiao) return false;
+    return true;
+  }).sort(function (a, b) { return a.min - b.min; });
+}
+function sugHTML(p) {
+  var fxs = faixasDoImovel(p).map(function (f) { return f.id === "facima" ? "Acima do MCMV" : "MCMV · " + f.rotulo; }).join(" · ");
+  return '<button type="button" class="sug" data-nome="' + p.nome + '" aria-pressed="' + (selecionados[p.nome] ? "true" : "false") + '">'
+    + '<img src="' + p.img + '" alt="" loading="lazy"><span><b>' + p.nome + '</b>'
+    + '<small>📍 ' + localizacaoExibida(p) + ' · ' + p.quartos + '</small>'
+    + '<small>A partir de ' + brl(p.min) + ' · entrega ' + p.entrega + ' · ' + fxs + '</small></span>'
+    + '<span class="check" aria-hidden="true">✓</span></button>';
+}
+function renderSugestao() {
+  if (!rendaValor) { caixaSugestao.innerHTML = sugestaoInicial; sugestoesExibidas = []; faixaAtual = null; return; }
+  faixaAtual = faixaDaRenda(rendaValor);
+  var titulo, classe, descricao, teto = null, rotuloLista;
+  if (faixaAtual === null) {
+    classe = "facima"; titulo = "Sua renda está abaixo da Faixa 1 e 2";
+    descricao = "Com renda bruta de " + brl(rendaValor) + ", você ainda não atinge o início da Faixa 1 e 2 (R$ 2.550). Não desanime: fale com o Gabriel para avaliar composição de renda com outra pessoa, entrada e outras possibilidades. Abaixo, os menores valores do catálogo para você conhecer.";
+    rotuloLista = "Menores valores do catálogo, para avaliar com o Gabriel:";
+  } else if (faixaAtual === "acima") {
+    classe = "facima"; titulo = "Sua renda está acima das faixas do MCMV";
+    descricao = "Com renda bruta de " + brl(rendaValor) + ", acima de R$ 13.000, você pode olhar todos os empreendimentos — inclusive os Sensia, com unidades acima do teto de R$ 600.000 do programa. O Gabriel te explica as condições fora do Minha Casa, Minha Vida.";
+    rotuloLista = "Empreendimentos para o seu perfil:";
+  } else {
+    classe = faixaAtual.id; teto = faixaAtual.teto;
+    titulo = "Você está na " + faixaAtual.rotulo + " do Minha Casa, Minha Vida";
+    descricao = "Renda bruta de " + brl(rendaValor) + " (faixa de " + faixaAtual.rendaTxt + "): imóveis de até " + brl(teto) + ". Abaixo, os empreendimentos com unidades até esse teto, já considerando a cidade escolhida.";
+    rotuloLista = "Empreendimentos sugeridos para a sua faixa:";
+  }
+  var lista = compativeis(teto, true), foraDaCidade = false;
+  if (!lista.length) { lista = compativeis(teto, false); foraDaCidade = true; }
+  sugestoesExibidas = lista.slice(0, 6);
+  var nomesValidos = {};
+  lista.forEach(function (p) { nomesValidos[p.nome] = true; });
+  Object.keys(selecionados).forEach(function (n) { if (!nomesValidos[n]) delete selecionados[n]; });
+  caixaSugestao.innerHTML =
+    '<div class="faixa-atual ' + classe + '"><b>' + titulo + '</b><span>' + descricao + '</span></div>'
+    + (foraDaCidade ? "<p>Na cidade escolhida não há unidades até o teto da sua faixa no catálogo de 18/12/2026. Veja opções compatíveis na outra cidade:</p>" : "")
+    + "<p><strong style=\"color:var(--ink)\">" + rotuloLista + "</strong> Toque para marcar os que você gostar — eles vão na sua mensagem.</p>"
+    + '<div class="lista">' + sugestoesExibidas.map(sugHTML).join("") + "</div>"
+    + (lista.length > sugestoesExibidas.length
+        ? '<button type="button" class="ver-todas" id="ver-todas">Ver todas as ' + lista.length + ' opções compatíveis no catálogo ›</button>' : "")
+    + "<p>A faixa é uma referência pelo valor do imóvel: o enquadramento final depende da unidade e da análise de renda e crédito, sem promessa de aprovação ou subsídio.</p>";
+}
+caixaSugestao.addEventListener("click", function (e) {
+  if (e.target.closest("#ver-todas")) {
+    filtro.faixa = (faixaAtual && faixaAtual !== "acima") ? faixaAtual.id : "";
+    document.getElementById("f-faixa").value = filtro.faixa;
+    renderCatalogo(); location.hash = "catalogo"; return;
+  }
+  var b = e.target.closest(".sug"); if (!b) return;
+  var nome = b.getAttribute("data-nome");
+  if (selecionados[nome]) delete selecionados[nome]; else selecionados[nome] = true;
+  b.setAttribute("aria-pressed", selecionados[nome] ? "true" : "false");
+  track("sugestao_marcada", { empreendimento: nome, marcado: !!selecionados[nome] });
+});
+
+document.getElementById("lead-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target, err = document.getElementById("form-err");
+  var nome = f.nome.value.trim(), tel = f.telefone.value.replace(/\D/g, "");
+  if (nome.length < 2 || tel.length < 10) {
+    err.textContent = "Preencha seu nome e um WhatsApp válido com DDD para o Gabriel te responder.";
+    err.style.display = "block"; return;
+  }
+  err.style.display = "none";
+  /* Estrutura da mensagem definida pelo Gabriel: ordem, rótulos em
+     negrito (*...*) e linhas em branco entre as seções. As linhas
+     condicionais são a parcela ideal e o campo livre
+     "Quer contar algo mais?", só quando preenchidos. */
+  var linhas = [
+    "Olá, Gabriel! Vim pelo seu link na bio e quero encontrar meu apartamento. 🏠",
+    "",
+    "Nome: " + nome,
+    "Meu WhatsApp: " + tel,
+    "",
+    "*Cidade de interesse:* " + f.cidade.value,
+    ""
+  ];
+  if (rendaValor) {
+    linhas.push("*Renda bruta mensal da família:* " + brl(rendaValor), "");
+    if (faixaAtual === null)
+      linhas.push("*Faixa MCMV indicada:* abaixo da Faixa 1 e 2 (começa em R$ 2.550) — quero avaliar as possibilidades com você.");
+    else if (faixaAtual === "acima")
+      linhas.push("*Faixa MCMV indicada:* acima das faixas do MCMV (renda acima de R$ 13.000).");
+    else
+      linhas.push("*Faixa MCMV indicada:* " + faixaAtual.rotulo + " (renda de " + faixaAtual.rendaTxt + ", imóvel até " + brl(faixaAtual.teto) + ").");
+  } else {
+    linhas.push("*Renda bruta mensal da família:* prefiro informar depois", "",
+      "*Faixa MCMV indicada:* a confirmar com você.");
+  }
+  if (parcelaValor)
+    linhas.push("", "*Parcela ideal por mês:* " + brl(parcelaValor));
+  var marcados = sugestoesExibidas.filter(function (p) { return selecionados[p.nome]; });
+  var listaMsg = marcados.length ? marcados : sugestoesExibidas;
+  if (rendaValor && listaMsg.length) {
+    linhas.push("", "*Empreendimento:*", "");
+    listaMsg.forEach(function (p) {
+      linhas.push("• " + p.nome + " (" + localizacaoExibida(p) + ") — a partir de " + brl(p.min) + ", entrega " + p.entrega);
+    });
+  }
+  linhas.push("", "*Tenho FGTS:* " + getFgts());
+  var mensagemLivre = f.mensagem.value.trim();
+  if (mensagemLivre)
+    linhas.push("", "*Quer contar algo mais?* " + mensagemLivre);
+  track("lead_formulario_enviado", { cidade: f.cidade.value,
+    faixa_mcmv: faixaAtual === null ? (rendaValor ? "abaixo" : "nao_informada") : (faixaAtual === "acima" ? "acima" : faixaAtual.id) });
+  if (window.fbq) fbq("track", "Lead");
+  window.open(whatsLink(linhas.join("\n")), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
